@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" role="img" aria-labelledby="d3-title d3-desc">
+  <title id="d3-title">2026 Top State and Local Lottery Tax Rates Comparison</title>
+  <desc id="d3-desc">Horizontal bar chart comparing 2026 top state and local lottery tax rates across California, Michigan, Illinois, Virginia, New Jersey, New York State, and New York City.</desc>
+  <rect width="720" height="290" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="28" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="700" fill="#0f2744">2026 Top State &amp; Local Tax Bite on Lottery Jackpots</text>
+  <text x="28" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="12" fill="#475569">Where you live can change your take-home payout by nearly 15% on top of federal taxes.</text>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="12" fill="#1e293b">
+    <text x="155" y="92" text-anchor="end" font-weight="600">California (CA)</text><rect x="168" y="79" width="8" height="18" rx="3" fill="#10b981"/><text x="184" y="92" font-weight="700" fill="#065f46">0.00% (CA Lottery prizes exempt)</text>
+    <text x="155" y="122" text-anchor="end" font-weight="600">Michigan (MI)</text><rect x="168" y="109" width="128" height="18" rx="3" fill="#0ea5e9"/><text x="304" y="122" font-weight="700">4.25% flat state rate</text>
+    <text x="155" y="152" text-anchor="end" font-weight="600">Illinois (IL)</text><rect x="168" y="139" width="149" height="18" rx="3" fill="#0284c7"/><text x="325" y="152" font-weight="700">4.95% flat state rate</text>
+    <text x="155" y="182" text-anchor="end" font-weight="600">Virginia (VA)</text><rect x="168" y="169" width="173" height="18" rx="3" fill="#0d7a5f"/><text x="349" y="182" font-weight="700">5.75% top rate (4% withheld)</text>
+    <text x="155" y="212" text-anchor="end" font-weight="600">New Jersey (NJ)</text><rect x="168" y="199" width="322" height="18" rx="3" fill="#d97706"/><text x="498" y="212" font-weight="700">10.75% top (5%/8% withheld)</text>
+    <text x="155" y="242" text-anchor="end" font-weight="600">New York State</text><rect x="168" y="229" width="327" height="18" rx="3" fill="#b45309"/><text x="503" y="242" font-weight="700">10.90% top withholding</text>
+    <text x="155" y="272" text-anchor="end" font-weight="700" fill="#991b1b">New York City</text><rect x="168" y="259" width="443" height="18" rx="3" fill="#dc2626"/><text x="619" y="272" font-weight="700" fill="#991b1b">14.776% total</text>
+  </g>
+</svg>

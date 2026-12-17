@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40" width="220" height="40" role="img" aria-label="LottoAnnuityLab">
+  <rect x="0" y="4" width="32" height="32" rx="8" fill="#0f2744"/>
+  <path d="M8 26 L13 21 L18 23 L24 13" fill="none" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="13" r="2.2" fill="#34d399"/>
+  <text x="42" y="25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="18" font-weight="800" fill="#0f2744" letter-spacing="-0.4">LottoAnnuity<tspan fill="#0d7a5f">Lab</tspan></text>
+</svg>

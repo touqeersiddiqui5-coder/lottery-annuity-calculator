@@ -1,0 +1,15 @@
+{
+  "name": "LottoAnnuityLab \u2014 2026 Lottery Annuity & Tax Calculator",
+  "short_name": "LottoAnnuityLab",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#0f2744",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://lottery-annuity-calculator.com/sitemap.xml
+# AI & Answer Engine Overview: https://lottery-annuity-calculator.com/llms.txt

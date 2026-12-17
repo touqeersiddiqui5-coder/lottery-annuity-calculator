@@ -1,0 +1,29 @@
+# LottoAnnuityLab — 2026 US Lottery Annuity & Tax Calculators
+
+> Independent, static US personal finance calculator hub modeling 30-year graduated lottery annuities (+5%/yr), lump sum cash values, and 2026 federal (IRS Rev. Proc. 2025-32) and 50-state lottery taxes. Reviewed by David Alvarez, EA. Not affiliated with any lottery commission; zero ticket sales.
+
+## Core Calculators
+- [Lottery Annuity Calculator](https://lottery-annuity-calculator.com/): Primary 30-year graduated annuity vs. lump sum calculator with 2026 IRS brackets, 50-state tax engine, break-even investment return slider, split-ticket pool mode, and CSV export.
+- [Taxes on Lottery Winnings Calculator](https://lottery-annuity-calculator.com/lottery-tax-calculator/): Federal 24% Form W-2G withholding vs. actual 2026 progressive federal tax (up to 37%) and 50-state tax rates.
+- [Powerball Annuity Payout Calculator](https://lottery-annuity-calculator.com/powerball-annuity-calculator/): 30-payment Powerball 5% escalation schedule vs. cash value comparison.
+- [All Calculators Directory](https://lottery-annuity-calculator.com/calculators/): Complete index of tools and guides.
+
+## State Lottery Tax Calculators
+- [New York & NYC Lottery Tax Calculator](https://lottery-annuity-calculator.com/lottery-tax-calculator/new-york/): 10.9% NY State + 3.876% NYC resident + Yonkers 16.75% surcharge.
+- [Virginia Lottery Tax Calculator](https://lottery-annuity-calculator.com/lottery-tax-calculator/virginia/): 4.00% withholding vs. 5.75% top marginal rate over $17,000; $10M+ anonymity.
+- [Michigan Lottery Payout Calculator](https://lottery-annuity-calculator.com/lottery-tax-calculator/michigan/): 4.25% flat state rate + local city tax notes (Detroit 2.4%).
+- [Illinois Lottery Payout Calculator](https://lottery-annuity-calculator.com/lottery-tax-calculator/illinois/): 4.95% flat state rate, 0% Chicago municipal tax, $250k+ anonymity.
+- [California Lottery Payout & Annuity Calculator](https://lottery-annuity-calculator.com/lottery-tax-calculator/california/): 0% California state tax on CA Lottery prizes; out-of-state ticket warning.
+- [New Jersey Lottery Tax Calculator](https://lottery-annuity-calculator.com/lottery-tax-calculator/new-jersey/): $10,000 per-prize exemption, 5%/8% tiered withholding vs. 10.75% top bracket.
+
+## Guides & Methodology
+- [Annuity vs. Lump Sum Guide](https://lottery-annuity-calculator.com/guides/annuity-vs-lump-sum/)
+- [Federal Withholding vs. Actual Tax Guide](https://lottery-annuity-calculator.com/guides/federal-lottery-tax-withholding-vs-actual-tax/)
+- [2026 Calculation Methodology](https://lottery-annuity-calculator.com/methodology/)
+- [About & Editorial Team](https://lottery-annuity-calculator.com/about/)
+
+## Key Verified 2026 Formulas & Data
+- Standard 30-Year Annuity Formula: Year 1 Gross = Jackpot / ((1.05^30 - 1) / 0.05) = Jackpot / 66.4388475 (~1.50514% of jackpot); each subsequent payment grows 5% annually (Year 30 = ~6.19537%).
+- 2026 IRS Standard Deductions: Single $16,100 | Married Filing Jointly $32,200 | Head of Household $24,150.
+- 2026 IRS Top 37% Bracket Thresholds: Single > $640,600 | Married Filing Jointly > $768,700 | Head of Household > $640,600.
+- Mandatory Federal Withholding: 24% on net lottery winnings > $5,000 (IRS Form W-2G); $0 FICA Social Security/Medicare tax.

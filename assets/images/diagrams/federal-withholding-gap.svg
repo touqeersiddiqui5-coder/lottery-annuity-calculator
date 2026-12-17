@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-labelledby="d2-title d2-desc">
+  <title id="d2-title">IRS 24% Upfront Withholding vs Actual 2026 Federal Tax Bill</title>
+  <desc id="d2-desc">Diagram comparing the 24 percent mandatory IRS lottery withholding of $240,000 against actual 2026 federal tax of $320,000.25 on a $1 million prize for a single filer.</desc>
+  <rect width="720" height="260" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="28" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="700" fill="#0f2744">The "Withholding Shock" on a $1,000,000 Prize (2026 Single Filer)</text>
+  <text x="28" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="12" fill="#475569">Mandatory IRS Form W-2G withholding (24%) rarely covers your final federal tax bill (up to 37%).</text>
+  <text x="28" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="12" font-weight="700" fill="#334155">At Prize Claim (Withheld Immediately)</text>
+  <rect x="28" y="106" width="664" height="32" rx="6" fill="#e2e8f0"/>
+  <rect x="28" y="106" width="159" height="32" rx="6" fill="#0f2744"/>
+  <text x="107" y="126" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" fill="#ffffff">24% IRS ($240k)</text>
+  <text x="435" y="126" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" fill="#0f2744">Check Received Before State Tax: $760,000</text>
+  <text x="28" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="12" font-weight="700" fill="#334155">At April Tax Filing (Actual 2026 Progressive Federal Tax)</text>
+  <rect x="28" y="182" width="664" height="32" rx="6" fill="#d1fae5"/>
+  <rect x="28" y="182" width="159" height="32" rx="6" fill="#0f2744"/>
+  <rect x="187" y="182" width="53" height="32" fill="#d97706"/>
+  <text x="107" y="202" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" fill="#ffffff">$240k Paid</text>
+  <text x="213" y="202" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#ffffff">+$80k</text>
+  <text x="466" y="202" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" fill="#065f46">True Net After Federal Tax: $679,999.75</text>
+  <text x="28" y="242" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, 'DejaVu Sans', sans-serif" font-size="11" fill="#b45309" font-weight="600">Extra Federal Tax Due in April: $80,000.25 (before any applicable state or local income taxes)</text>
+</svg>
